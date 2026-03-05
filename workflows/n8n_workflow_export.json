@@ -1,0 +1,55 @@
+{
+  "name": "Clara Demo → Agent Pipeline",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d64a5184-4ec8-4782-b4b3-80a29bb20aeb",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "jsCode": "const { execSync } = require('child_process');\n\ntry {\n  const output = execSync('python3 /files/scripts/test.py').toString();\n  return [{ json: { result: output } }];\n} catch (error) {\n  return [{ json: { error: error.message } }];\n}"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        208,
+        0
+      ],
+      "id": "5d8e7c11-478f-41de-8b05-be47cae1a868",
+      "name": "Code in JavaScript"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "83beb53d-3380-4181-a322-93d4bc00c352",
+  "meta": {
+    "instanceId": "b7b728d80777d306cb617bd30482d99c4d12666a284816e0c9fd53520fd824b2"
+  },
+  "id": "iOIHDfrwKHcRbaRe",
+  "tags": []
+}

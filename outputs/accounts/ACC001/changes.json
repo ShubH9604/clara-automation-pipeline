@@ -1,0 +1,20 @@
+{
+  "values_changed": {
+    "root['business_hours']['days']": {
+      "new_value": "Mon-Sat",
+      "old_value": "all"
+    },
+    "root['business_hours']['start']": {
+      "new_value": "09:00",
+      "old_value": "00:00"
+    },
+    "root['business_hours']['end']": {
+      "new_value": "18:00",
+      "old_value": "23:59"
+    }
+  },
+  "iterable_item_added": {
+    "root['services_supported'][3]": "water heater installation",
+    "root['emergency_definition'][1]": "gas leakage."
+  }
+}

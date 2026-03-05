@@ -1,0 +1,21 @@
+{
+  "agent_name": "Alpha Plumbing Services. Agent",
+  "voice_style": "professional",
+  "business_hours": {
+    "days": "Mon-Sat",
+    "start": "09:00",
+    "end": "18:00",
+    "timezone": "IST"
+  },
+  "services": [
+    "pipe repair",
+    "leak fixing",
+    "and drainage cleaning.",
+    "water heater installation"
+  ],
+  "emergency": [
+    "burst pipes and severe leakage.",
+    "gas leakage."
+  ],
+  "version": "v2"
+}

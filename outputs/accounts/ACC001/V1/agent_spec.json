@@ -1,0 +1,19 @@
+{
+  "agent_name": "Alpha Plumbing Services. Agent",
+  "voice_style": "professional",
+  "business_hours": {
+    "days": "all",
+    "start": "00:00",
+    "end": "23:59",
+    "timezone": "IST"
+  },
+  "services": [
+    "pipe repair",
+    "leak fixing",
+    "and drainage cleaning."
+  ],
+  "emergency": [
+    "burst pipes and severe leakage."
+  ],
+  "version": "v1"
+}

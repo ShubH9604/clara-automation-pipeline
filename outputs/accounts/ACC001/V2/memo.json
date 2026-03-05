@@ -1,0 +1,22 @@
+{
+  "account_id": "ACC001",
+  "company_name": "Alpha Plumbing Services.",
+  "business_hours": {
+    "days": "Mon-Sat",
+    "start": "09:00",
+    "end": "18:00",
+    "timezone": "IST"
+  },
+  "office_address": "MG Road, Bangalore.",
+  "services_supported": [
+    "pipe repair",
+    "leak fixing",
+    "and drainage cleaning.",
+    "water heater installation"
+  ],
+  "emergency_definition": [
+    "burst pipes and severe leakage.",
+    "gas leakage."
+  ],
+  "questions_or_unknowns": []
+}
